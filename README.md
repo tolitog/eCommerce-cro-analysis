@@ -1,5 +1,13 @@
-# eCommerce-cro-analysis
+Here's the updated README with the Kaggle link and dashboard images added:
+
+---
+
 E-Commerce CRO Funnel Analysis
+
+Dashboard Preview
+
+![Dashboard 1](dashboard%201.png)
+![Dashboard 2](dashboard%202.png)
 
 This project proves I can approach a dataset the way a CRO analyst approaches a client engagement — start with the funnel, find where users stop moving toward a purchase, and deliver a recommendation the business can act on. The analysis was built on a synthetic e-commerce event dataset that mirrors the structure of a real GA4 export, covering 320,000 events across five funnel stages, four traffic sources, two device types, and five product categories. Because the data is synthetic, some numbers are unrealistic by real-world standards — and where that is the case, I said so.
 
@@ -24,6 +32,8 @@ Analysis was done in Python using Pandas. The funnel drop-off, traffic source co
 Tools Used
 
 Python with Pandas, Google Looker Studio, Google Sheets
+
+Dataset: User Event Funnel and Retention Analytics Dataset — available on Kaggle at https://www.kaggle.com/datasets/yashch05/user-event-funnel-and-retention-analytics-dataset
 
 Dashboard
 
